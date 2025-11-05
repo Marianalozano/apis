@@ -1,0 +1,105 @@
+/* Fuente y colores base */
+:root {
+  /* 🎨 Paleta actualizada con tonos más rosados */
+  --rose-100: #FFC2E0;   /* Rosa claro */
+  --rose-300: #FF6FB5;   /* Rosa medio */
+  --rose-500: #FF2D95;   /* Rosa principal */
+  --rose-700: #C70067;   /* Rosa profundo */
+  
+  /* 🖤 Negro como color secundario */
+  --black-800: #1A1A1A;  /* Fondo principal negro */
+  --black-900: #0E0E0E;  /* Negro más intenso */
+
+  /* Texto */
+  --text-100: #ffffff;
+  --text-300: #e3dce1;
+}
+
+/* Fondo general con negro como tono secundario */
+html, body {
+  background: var(--black-900);
+  color: var(--text-100);
+  font-family: "Poppins", sans-serif;
+}
+
+/* 🎀 Navbar con fondo más rosa e iluminación suave */
+.navbar {
+  background-color: var(--rose-700) !important; /* Antes: negro */
+  box-shadow: 0 0 15px rgba(255, 45, 149, 0.4);
+}
+
+.logo-dot {
+  display: inline-block;
+  width: .75rem; height: .75rem;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--rose-500), var(--rose-100));
+  box-shadow: 0 0 15px rgba(255, 45, 149, .7);
+}
+
+/* 🌸 Sección superior con degradado rosa */
+.gradient-hero {
+  background: linear-gradient(180deg, rgba(255, 45, 149, 0.25), rgba(26, 26, 26, 0.9));
+  border-bottom: 1px solid rgba(255, 45, 149, 0.4);
+}
+
+/* 💎 Tarjeta con borde rosado y fondo oscuro */
+.card-rose {
+  background: linear-gradient(180deg, rgba(255, 45, 149, 0.12), rgba(0, 0, 0, 0.4)) padding-box,
+              linear-gradient(135deg, rgba(255, 45, 149, .7), rgba(199, 0, 103, .5)) border-box;
+  border: 1px solid transparent;
+  border-radius: 1rem;
+  backdrop-filter: blur(6px);
+}
+
+/* 🧁 Ítems del resultado */
+.bg-item {
+  background-color: rgba(255, 45, 149, 0.1);
+  color: var(--text-100);
+  border-color: rgba(255, 45, 149, 0.3);
+}
+
+/* 💖 Botones con más vida */
+.btn-primary {
+  --bs-btn-bg: var(--rose-500);
+  --bs-btn-border-color: var(--rose-500);
+  --bs-btn-hover-bg: var(--rose-700);
+  --bs-btn-hover-border-color: var(--rose-700);
+  --bs-btn-focus-shadow-rgb: 255, 45, 149;
+  color: #fff;
+  box-shadow: 0 0 10px rgba(255, 45, 149, .25);
+}
+
+/* Botón secundario */
+.btn-outline-light {
+  --bs-btn-color: var(--text-100);
+  --bs-btn-border-color: var(--rose-300);
+  --bs-btn-hover-bg: var(--rose-300);
+  --bs-btn-hover-color: #1A1A1A;
+}
+
+/* Inputs con borde rosa */
+.form-control {
+  background-color: var(--black-800);
+  border-color: rgba(255, 45, 149, 0.3);
+  color: var(--text-100);
+}
+.form-control:focus {
+  border-color: var(--rose-500);
+  box-shadow: 0 0 0 .25rem rgba(255, 45, 149, .25);
+}
+
+/* 🌺 Alert personalizada */
+.alert-rose {
+  --bs-alert-bg: rgba(255, 45, 149, 0.1);
+  --bs-alert-border-color: rgba(255, 45, 149, 0.4);
+  --bs-alert-color: var(--text-100);
+  border-left: 4px solid var(--rose-500);
+}
+
+/* Footer oscuro elegante */
+footer {
+  background: var(--black-800);
+  color: var(--text-300);
+  border-top: 1px solid rgba(255, 45, 149, 0.4);
+}
+.text-pink { color: var(--rose-300) !important; }
